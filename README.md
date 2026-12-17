@@ -2,7 +2,7 @@
 
 **OBD Master** turns your Android phone into an OBD2 car diagnostic tool. Connect an ELM327 adapter to look up diagnostic trouble codes (DTCs), read error codes and watch live gauges.
 
-[**Download OBD Master APP**](https://github.com/WireonwebLabs/Spendly-AI-is-a-smart-personal-finance-app-that-helps-users-track-expenses/releases/download/1.0.1/spendly.apk) · [Website](https://wireonweblabs.netlify.app/app/obdmaster)
+[**Download OBD Master APP**](https://github.com/WireonwebLabs/OBD-Master-OBD2-Scanner-for-ELM327-Check-Engine-Code-Reader-Live-Car-Data/releases) · [Website](https://wireonweblabs.netlify.app/app/obdmaster)
 
 <p align="center">
 <img width="832" height="406" alt="image" src="https://github.com/user-attachments/assets/5db0d2fc-fbcc-4c5f-a72a-961a4b8e5d54" />
