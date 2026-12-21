@@ -18,6 +18,13 @@
 - **DTC lookup:** search diagnostic trouble codes.
 - **Live gauges:** follow engine data in real time.
 
+## How to install
+ 
+1. Download the APK from the [latest release](https://github.com/WireonwebLabs/OBD-Master-OBD2-Scanner-for-ELM327-Check-Engine-Code-Reader-Live-Car-Data/releases/latest).
+2. Open it on your Android phone.
+3. If asked, allow installation from unknown sources. This is normal for an app installed outside a store.
+4. Open OBD Master and start.
+
 ## Getting started
 
 1. Plug the ELM327 adapter into the OBD2 port, usually under the dashboard.
